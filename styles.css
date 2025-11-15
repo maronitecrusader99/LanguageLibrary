@@ -1,0 +1,854 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #333;
+    background-color: #f7f9fc;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+/* --- Navigation Bar --- */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+    background-color: white;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.logo {
+    font-size: 1.4em;
+    font-weight: bold;
+    color: #007bff; 
+    letter-spacing: 0.5px;
+}
+
+nav ul {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    color: #555;
+    font-size: 1em;
+    padding: 5px 0;
+    position: relative;
+    transition: color 0.3s, transform 0.3s;
+}
+
+/* Navigation Hover Effect */
+nav a:hover {
+    color: #007bff; 
+    transform: translateY(-2px);
+}
+
+/* Specfic Page Styling */
+nav a.current {
+    color: #007bff; 
+    transform: translateY(-2px); 
+}
+
+.login-btn {
+    background-color: #007bff; 
+    color: white;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 1em;
+    font-weight: bold;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.login-btn:hover {
+    background-color: #0056b3;
+    transform: translateY(-1px);
+}
+
+/* --- Main Content Styling --- */
+main {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.ImportantPart {
+    margin-bottom: 70px;
+}
+
+.ImportantPart h1 {
+    font-size: 3em;
+    margin-bottom: 10px;
+    color: #2c3e50;
+}
+
+.ImportantPart p {
+    color: #7f8c8d;
+    margin-bottom: 40px;
+    font-size: 1.1em;
+}
+
+.explore-btn-link {
+    display: inline-block;
+}
+
+.explore-btn {
+    background-color: #007bff; 
+    color: white;
+    padding: 15px 35px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1.2em;
+    font-weight: bold;
+    letter-spacing: 1px;
+    box-shadow: 0 4px 6px rgba(0, 123, 255, 0.3);
+    transition: background-color 0.3s, transform 0.2s, box-shadow 0.3s;
+}
+
+.explore-btn:hover {
+    background-color: #0056b3; 
+    transform: translateY(-2px);
+    box-shadow: 0 6px 8px rgba(0, 123, 255, 0.4);
+}
+
+/* Featured Section */
+.featured h2 {
+    font-size: 2em;
+    color: #34495e;
+    margin-bottom: 40px;
+}
+
+.slideshow-container {
+    display: inline-block;
+    padding: 25px;
+    background-color: #eaf3ff;
+    border-radius: 12px;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* (Desktop) */
+.slideshow-placeholder {
+    width: 500px; 
+    height: 320px;
+    position: relative; 
+    background: none; 
+    border-radius: 10px;
+    overflow: hidden; 
+}
+
+.slideshow-placeholder img.slide {
+    position: absolute; 
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    top: 0;
+    left: 0;
+    transition: opacity 0.5s ease-in-out; 
+}
+
+/* jj */
+
+.dot-navigation {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+}
+
+.dot {
+    height: 10px;
+    width: 10px;
+    background-color: #b0c4de;
+    border-radius: 50%;
+    display: inline-block;
+    cursor: pointer; 
+}
+
+.dot.active {
+    background-color: #007bff; 
+}
+
+/* --- Footer Styling for Desktop Client --- */
+footer {
+    background-color: #192350; 
+    color: white;
+    padding: 40px 50px; 
+    display: flex;
+    justify-content: space-between; 
+    align-items: flex-start;
+}
+
+.footer-section {
+    flex-grow: 1; 
+    flex-shrink: 1; 
+}
+
+.footer-section.about {
+    flex-basis: 40%; 
+    max-width: 40%; 
+    margin-right: 5%; 
+}
+
+.footer-section.explore {
+    flex-basis: 20%;
+    max-width: 25%;
+}
+
+.footer-section.contact {
+    flex-basis: 25%;
+    max-width: 30%;
+}
+
+.footer-section h3 {
+    font-size: 1.3em;
+    margin-bottom: 15px;
+    font-weight: 600;
+    padding-bottom: 5px;
+    color: white; 
+}
+
+.footer-section.about h3 {
+    font-size: 1.6em;
+    border-bottom: none;
+    color: white; 
+    font-weight: bold;
+}
+
+.footer-section p, .footer-section a {
+    font-size: 0.95em;
+    color: #DCDCDC; 
+    margin-bottom: 8px;
+    line-height: 1.5; 
+    transition: color 0.3s;
+}
+
+.footer-section.explore a {
+    color: #DCDCDC; 
+    display: block; 
+    margin-bottom: 5px;
+}
+
+.footer-section a:hover {
+    color: white;
+    text-decoration: underline;
+}
+
+/* --- Query for Responsiveness on Mobile --- */
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        padding: 15px 20px;
+    }
+
+    nav ul {
+        gap: 15px;
+        margin: 10px 0;
+    }
+
+    .login-btn {
+        margin-top: 10px;
+    }
+
+
+    .slideshow-placeholder {
+        width: 100%;
+        max-width: 90vw; /* Fixed, initial width was not working */
+        height: 200px;
+    }
+
+    .slideshow-container {
+        display: block; 
+        width: 100%;
+        padding: 15px; 
+    }
+    
+    .ImportantPart {
+        margin-bottom: 50px;
+    }
+    
+    /* Footer Stacking */
+    footer {
+        flex-direction: column;
+        align-items: flex-start; 
+        text-align: left; 
+        gap: 0; 
+        padding: 40px 20px; 
+    }
+    
+    .footer-section, .footer-section.about, .footer-section.explore, .footer-section.contact {
+        flex-basis: auto; 
+        max-width: 100%;
+        margin-right: 0;
+        margin-bottom: 30px; 
+    }
+}
+
+/* --- New Styles for Languages Page (languages.html) --- */
+
+.language-intro {
+    padding: 0 20px;
+    margin-bottom: 30px;
+}
+.language-intro h1 {
+    font-size: 2.8em;
+    color: #2c3e50;
+    margin-bottom: 10px;
+}
+.language-intro p {
+    color: #7f8c8d;
+    font-size: 1.1em;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* Search Bar */
+.language-search {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 60px;
+}
+
+#language-search-input {
+    padding: 12px 15px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 1em;
+    width: 350px;
+    max-width: 80%;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.search-btn {
+    background-color: #007bff;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 1em;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.search-btn:hover {
+    background-color: #0056b3;
+}
+
+/* Language Grid Styling */
+.language-grid-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.language-card {
+    background-color: #f0f8ff; 
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 250px;
+    text-align: center;
+    transition: transform 0.2s, box-shadow 0.2s;
+    cursor: pointer;
+}
+
+.language-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.card-placeholder {
+    width: 100%;
+    height: 100px;
+    background: #eaf3ff;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card-icon {
+    width: 70px; 
+    height: 70px;
+    object-fit: contain;
+}
+
+.language-card h3 {
+    font-size: 1.5em;
+    color: #007bff;
+    margin-bottom: 5px;
+}
+
+.language-card p {
+    color: #555;
+    font-size: 0.9em;
+    margin-bottom: 15px;
+}
+
+.language-card a {
+    display: inline-block;
+    color: #007bff;
+    font-weight: bold;
+    border-bottom: 2px solid transparent; 
+}
+
+.language-card a:hover {
+    border-bottom: 2px solid transparent; 
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+    .language-grid-container {
+        gap: 20px;
+    }
+    .language-card {
+        width: 45%; /* Two */
+        min-width: 150px;
+    }
+    .language-search {
+        flex-direction: column;
+    }
+    #language-search-input {
+        width: 90%;
+        max-width: none;
+    }
+    .search-btn {
+        width: 90%;
+    }
+    .language-intro h1 {
+        font-size: 2.2em;
+    }
+}
+
+/* --- New Styles for Contact Page (contact.html) --- */
+
+.contact-form-container {
+    max-width: 650px;
+    margin: 0 auto;
+    padding: 0 20px 80px 20px;
+    text-align: center;
+}
+
+.contact-form-container h1 {
+    font-size: 3em;
+    color: #2c3e50;
+    margin-bottom: 10px;
+}
+
+.contact-description {
+    color: #7f8c8d;
+    font-size: 1.1em;
+    margin-bottom: 40px;
+}
+
+.contact-form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    text-align: left;
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.form-row {
+    display: flex;
+    gap: 20px;
+    width: 100%;
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.input-group label {
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: #333;
+    font-size: 1em;
+}
+
+.input-group input[type="text"],
+.input-group input[type="email"],
+.input-group textarea {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 1em;
+    box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.05);
+    transition: border-color 0.3s;
+}
+
+.input-group input:focus,
+.input-group textarea:focus {
+    border-color: #007bff;
+    outline: none;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+}
+
+.input-group.full-width {
+    width: 100%;
+}
+
+/* Terms Checkbox */
+.terms-checkbox {
+    flex-direction: row;
+    align-items: center;
+}
+
+.terms-checkbox input[type="checkbox"] {
+    margin-right: 10px;
+    width: 18px;
+    height: 18px;
+    min-width: 18px;
+    cursor: pointer;
+}
+
+.terms-checkbox label a {
+    color: #007bff;
+    text-decoration: none;
+    font-weight: normal;
+}
+
+.terms-checkbox label a:hover {
+    text-decoration: underline;
+}
+
+.submit-btn {
+    background-color: #007bff;
+    color: white;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 1.1em;
+    font-weight: bold;
+    transition: background-color 0.3s, transform 0.2s;
+    width: auto; 
+    margin: 0 auto; 
+    display: block;
+}
+
+.submit-btn:hover {
+    background-color: #0056b3;
+    transform: translateY(-1px);
+}
+
+/* --- Mobile Responsiveness --- */
+@media (max-width: 600px) {
+    .contact-form-container h1 {
+        font-size: 2.5em;
+    }
+    .contact-description {
+        font-size: 1em;
+    }
+    .form-row {
+        flex-direction: column;
+        gap: 20px;
+    }
+    .contact-form {
+        padding: 20px;
+    }
+}
+
+/* --- New Styles for About Page (about.html) --- */
+
+.about-page {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.about-section {
+    max-width: 800px;
+    margin: 0 auto 50px auto;
+}
+
+.mission-section .page-title {
+    font-size: 3em;
+    color: #2c3e50;
+    margin-bottom: 10px;
+}
+
+.mission-text {
+    color: #7f8c8d;
+    font-size: 1.1em;
+    line-height: 1.6;
+}
+
+.about-features-grid {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-bottom: 80px;
+    padding: 0 20px;
+}
+
+.feature-card {
+    background-color: #f0f8ff; 
+    border: 1px solid #e0e0e0;
+    border-radius: 12px;
+    padding: 30px 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+    flex: 1 1 30%; 
+    max-width: 250px;
+    transition: box-shadow 0.3s;
+}
+
+.feature-card:hover {
+    box-shadow: 0 6px 15px rgba(0, 123, 255, 0.2);
+}
+
+.feature-card h3 {
+    font-size: 1.3em;
+    color: #007bff;
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.feature-card p {
+    font-size: 0.95em;
+    color: #555;
+    line-height: 1.4;
+}
+
+/* Headquarters */
+.headquarters-section .section-title {
+    font-size: 2.5em;
+    color: #2c3e50;
+    margin-bottom: 10px;
+}
+
+.hq-description {
+    color: #7f8c8d;
+    font-size: 1.1em;
+    margin-bottom: 30px;
+}
+
+.map-placeholder {
+    width: 100%;
+    max-width: 600px; 
+    height: 350px; 
+    background-color: #e6e6e6; 
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden; /* Ensures embedded map fits */
+}
+
+
+.map-text {
+    color: #888;
+    font-style: italic;
+}
+
+.map-address {
+    font-weight: bold;
+    color: #333;
+    margin-top: 10px;
+}
+
+/* --- Mobile Responsiveness --- */
+@media (max-width: 768px) {
+    .about-features-grid {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .feature-card {
+        max-width: 100%; 
+        padding: 20px;
+    }
+    
+    .mission-section .page-title {
+        font-size: 2.5em;
+    }
+
+    .map-placeholder {
+        height: 250px;
+    }
+}
+
+/* --- New Styles for Login/Sign Up Page (login.html) --- */
+
+.auth-page {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.auth-container {
+    max-width: 500px; 
+    margin: 0 auto;
+    padding: 0 20px 80px 20px;
+}
+
+.auth-container h1 {
+    font-size: 2.8em;
+    color: #2c3e50;
+    margin-bottom: 10px;
+}
+
+.auth-description {
+    color: #7f8c8d;
+    font-size: 1.1em;
+    margin-bottom: 40px;
+}
+
+.auth-toggle {
+    display: flex;
+    justify-content: center;
+    gap: 0; 
+    margin-bottom: 30px;
+    background-color: #eaf3ff; 
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.toggle-btn {
+    flex: 1; 
+    padding: 12px 25px;
+    border: none;
+    background-color: transparent;
+    color: #555;
+    font-size: 1.1em;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.toggle-btn.active {
+    background-color: #007bff; 
+    color: white;
+}
+
+
+.auth-form {
+    display: flex;
+    flex-direction: column; 
+    gap: 20px;
+    text-align: left;
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.auth-form .input-group label {
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: #333;
+    font-size: 1em;
+}
+
+.auth-form .input-group input[type="text"],
+.auth-form .input-group input[type="email"],
+.auth-form .input-group input[type="password"] {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 1em;
+    box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.05);
+    transition: border-color 0.3s;
+}
+
+.auth-form .input-group input:focus {
+    border-color: #007bff;
+    outline: none;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+}
+
+.signup-field.hidden {
+    display: none;
+}
+
+.auth-form .terms-checkbox {
+    flex-direction: row;
+    align-items: center;
+    margin-top: 10px; /* Add some space above */
+}
+
+.auth-form .terms-checkbox input[type="checkbox"] {
+    margin-right: 10px;
+    width: 18px;
+    height: 18px;
+    min-width: 18px; 
+    cursor: pointer;
+}
+
+.auth-form .terms-checkbox label a {
+    color: #007bff;
+    text-decoration: none;
+    font-weight: normal;
+}
+
+.auth-form .terms-checkbox label a:hover {
+    text-decoration: underline;
+}
+
+/* (reusing from contact form) */
+.auth-form .submit-btn {
+    background-color: #007bff;
+    color: white;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 1.1em;
+    font-weight: bold;
+    transition: background-color 0.3s, transform 0.2s;
+    width: auto; 
+    margin: 20px auto 0 auto; /* Center and add top margin */
+    display: block;
+}
+
+.auth-form .submit-btn:hover {
+    background-color: #0056b3;
+    transform: translateY(-1px);
+}
+
+/* --- Mobile Responsiveness --- */
+@media (max-width: 600px) {
+    .auth-container h1 {
+        font-size: 2.2em;
+    }
+    .auth-description {
+        font-size: 1em;
+    }
+    .auth-form {
+        padding: 20px;
+    }
+    .auth-toggle {
+        width: 100%;
+        max-width: 350px; 
+        margin-left: auto;
+        margin-right: auto;
+    }
+}
+

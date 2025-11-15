@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Languages</title>
+    <link rel="stylesheet" href="styles.css"> 
+</head>
+<body>
+
+    <header>
+        <div class="logo">Library Of Languages</div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="languages.html" class="current">Languages</a></li>
+                <li><a href="contact.html">Contact us</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+        </nav>
+        <a href="login.html" class="login-btn">Login</a>
+    </header>
+
+    <main class="languages-page">
+        <section class="language-intro">
+            <h1>Our Languages</h1>
+            <p>Explore a vast collection of resources and articles across a variety of languages.</p>
+        </section>
+
+        <div class="language-search">
+            <input type="text" id="language-search-input" placeholder="Search for a language...">
+            <button class="search-btn" onclick="filterLanguages()">Search</button>
+        </div>
+
+        <section class="language-grid-container">
+            
+            <div class="language-card" data-language="mandarin">
+                <div class="card-placeholder">
+                    <img src="images/china.png" alt="Mandarin" class="card-icon">
+                </div>
+                <h3>Mandarin</h3>
+                <p>Explore Mandarin Today, dive into several sources</p>
+                <a href="#">View Course</a>
+            </div>
+
+            <div class="language-card" data-language="armenian">
+                <div class="card-placeholder">
+                    <img src="images/armenia.png" alt="Armenian" class="card-icon">
+                </div>
+                <h3>Armenian</h3>
+                <p>Explore Armenian Today, dive into several sources</p>
+                <a href="#">View Course</a>
+            </div>
+
+            <div class="language-card" data-language="persian">
+                <div class="card-placeholder">
+                    <img src="images/persia.png" alt="Persian" class="card-icon">
+                </div>
+                <h3>Persian</h3>
+                <p>Explore Persian Today, dive into several sources</p>
+                <a href="#">View Course</a>
+            </div>
+
+            </section>
+    </main>
+
+    <footer>
+        <div class="footer-section about">
+            <h3>Library Of Languages</h3>
+            <p>Explore a world of resources and knowledge on languages. The perfect site for all language learners and enthusiasts alike.</p>
+        </div>
+        <div class="footer-section explore">
+            <h3>Explore</h3>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="languages.html">Languages</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+        </div>
+        <div class="footer-section contact">
+            <h3>Contact Us</h3>
+            <p>Email: LangLibrary@gmail.com</p>
+            <p>Address: 123 Langvilla Avenue</p>
+        </div>
+    </footer>
+
+    <script src="language_search.js"></script>
+</body>
+</html>
